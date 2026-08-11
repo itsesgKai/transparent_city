@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>新竹帝寶 CityLens 城市透鏡 — 數位雙生</title>
+<link rel="stylesheet" href="css/citylens.css">
+<!-- 字型非阻塞載入：載不到就用系統中文字型，不影響頁面啟動 -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap"
+      rel="stylesheet" media="print" onload="this.media='all'">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- 3D 舞台 -->
+  <div id="stage"></div>
+  <div id="tip"></div>
+
+  <!-- 頂列 -->
+  <header id="topbar">
+    <div class="tb-l">
+      <div class="brand">
+        <span class="brand-mark">JSL</span>
+        <span class="brand-txt"><b>新竹帝寶</b><i>CityLens 城市透鏡・數位雙生</i></span>
+      </div>
+    </div>
+    <div class="tb-r">
+      <div class="alert-wrap">
+        <button class="g-alert" id="global-alert">目前無緊急事件</button>
+        <div class="alert-pop" id="alert-pop" hidden></div>
+      </div>
+      <div class="clock" id="clock"></div>
+      <button id="btn-reset" title="回到城市總覽">城市總覽</button>
+      <button id="btn-collapse" title="收合／展開面板">▮</button>
+    </div>
+  </header>
+
+  <!-- 右側資訊面板 -->
+  <aside id="panel"></aside>
+
+  <!-- 底部系統 icon dock（同時是篩選器） -->
+  <nav id="dock-wrap">
+    <div id="dock"></div>
+  </nav>
+
+  <!-- 地圖上的返回鍵（下鑽後常駐顯示） -->
+  <button id="map-back" hidden><span class="mb-ar">←</span><span class="mb-tx"></span></button>
+
+  <!-- 圖例 -->
+  <div id="legend">
+    <div class="lg-row"><span class="dot s-ok"></span>正常</div>
+    <div class="lg-row"><span class="dot s-maint"></span>需注意（維養・壅塞・乾燥）</div>
+    <div class="lg-row"><span class="dot s-off"></span>未連線</div>
+    <div class="lg-row"><span class="dot s-alarm"></span>異常</div>
+    <div class="lg-row"><span class="dot s-alarm"></span>緊急事件（閃爍）</div>
+    <div class="lg-sep"></div>
+    <div class="lg-tip">左鍵拖曳旋轉・滾輪縮放・右鍵或 Shift 拖曳平移</div>
+  </div>
+
+  <div id="disclaimer">畫面為情境示意，所有數值為展示用模擬資料，實際服務與硬體設備以現場狀況為準</div>
+
+  <div id="loading"><div class="ld-in"><span></span><em id="ld-msg">正在生成數位雙生城市…</em></div></div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/systems.js"></script>
+<script src="js/mock.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
